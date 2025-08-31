@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "882378184262",
+    "project_id": "trading-group20",
+    "storage_bucket": "trading-group20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882378184262:android:aa1d97b0fca19b1ef4dc47",
+        "android_client_info": {
+          "package_name": "com.example.trading_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDePtu8liOADM-imJUxGfgi2NIsfplKLQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

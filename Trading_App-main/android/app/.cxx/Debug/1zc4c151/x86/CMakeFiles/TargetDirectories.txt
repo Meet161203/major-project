@@ -1,0 +1,2 @@
+C:/Users/MEET/Desktop/Group 20 8th semester project/Trading_App-main/android/app/.cxx/Debug/1zc4c151/x86/CMakeFiles/edit_cache.dir
+C:/Users/MEET/Desktop/Group 20 8th semester project/Trading_App-main/android/app/.cxx/Debug/1zc4c151/x86/CMakeFiles/rebuild_cache.dir
